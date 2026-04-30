@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "DevKitStudioPro"
+version = "1.0.0"
+id = "artifacts/devkitstudiopro"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 18211
+
+[services.development]
+run = "pnpm --filter @workspace/devkitstudiopro run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/devkitstudiopro", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/devkitstudiopro", "run", "serve" ]
+
+[services.env]
+PORT = "18211"
+BASE_PATH = "/"

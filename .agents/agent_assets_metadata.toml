@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "5W9KkTj4O7RUQGHFCTIwd"
+uri = "file://artifacts/devkitstudiopro/assets/images/icon.png"
+type = "image"
+title = "devkitstudiopro icon"
